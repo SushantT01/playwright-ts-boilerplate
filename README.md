@@ -117,6 +117,3 @@ npm run report       # Open HTML report
 
 ---
 
-## License
-
-MIT
